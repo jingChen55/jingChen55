@@ -22,12 +22,12 @@ Building multi-agent orchestration, cross-platform control planes, and practical
 ### 📦 Recent Releases
 
 <!-- recent_releases starts -->
+- [**grok-bot** `v1.1.3`](https://github.com/jingChen55/grok-bot/releases/tag/v1.1.3) — Grok Bot v1.1.3 *(2026-12-31)*
 - [**grok-bot** `v1.1.1`](https://github.com/jingChen55/grok-bot/releases/tag/v1.1.1) — Grok Bot v1.1.1 *(2026-12-30)*
 - [**grok-bot** `v1.1.0`](https://github.com/jingChen55/grok-bot/releases/tag/v1.1.0) — Grok Bot v1.1.0 *(2026-12-30)*
 - [**grok-bot** `v1.0.0`](https://github.com/jingChen55/grok-bot/releases/tag/v1.0.0) — Grok Bot v1.0.0 *(2026-12-30)*
 - [**agent-worktree-observer** `v0.2.1`](https://github.com/jingChen55/agent-worktree-observer/releases/tag/v0.2.1) — v0.2.1 — 页面可见版本号徽标与前后端版本统一 *(2026-12-26)*
 - [**agent-worktree-observer** `v0.2.0`](https://github.com/jingChen55/agent-worktree-observer/releases/tag/v0.2.0) — v0.2.0 — Automatic Local Project Discovery *(2026-12-26)*
-- [**agent-worktree-observer** `v0.1.0`](https://github.com/jingChen55/agent-worktree-observer/releases/tag/v0.1.0) — v0.1.0 — MiniMax Code MiniApp Plugin *(2026-12-26)*
 <!-- recent_releases ends -->
 
 ---
@@ -35,7 +35,7 @@ Building multi-agent orchestration, cross-platform control planes, and practical
 ### ✨ Recent Projects
 
 <!-- recent_projects starts -->
-- [**grok-bot**](https://github.com/jingChen55/grok-bot) (`Kotlin`) — Grok Bot Android App (Kotlin Compose) + PC Agent Gateway (omp / Claude Code / Codex / pi) with Web Console & Background Service Installer *(Updated 2026-12-30)*
+- [**grok-bot**](https://github.com/jingChen55/grok-bot) (`Kotlin`) — Grok Bot Android App (Kotlin Compose) + PC Agent Gateway (omp / Claude Code / Codex / pi) with Web Console & Background Service Installer *(Updated 2026-12-31)*
 - [**agent-worktree-observer**](https://github.com/jingChen55/agent-worktree-observer) (`HTML`) — Agent Worktree Observer — Read-only Git worktree, commit DAG & live multi-agent trace MiniApp plugin for MiniMax Code *(Updated 2026-12-26)*
 - [**group-intelligence-site**](https://github.com/jingChen55/group-intelligence-site) (`HTML`) — Group Intelligence 项目官网（GitHub Pages） *(Updated 2026-12-26)*
 - [**baton**](https://github.com/jingChen55/baton) (`TypeScript`) — Baton — Private, zero-relay multi-agent (Codex, Claude Code, custom CLI) remote control plane for macOS and Android *(Updated 2026-12-24)*
