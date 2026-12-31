@@ -47,27 +47,19 @@ Building multi-agent orchestration, cross-platform control planes, and practical
 
 <div align="center">
 
-<img alt="Profile Details" src="./profile-summary-card-output/default/0-profile-details.svg" />
+<img alt="Annual Profile Details & Contribution Graph" src="./profile-summary-card-output/default/0-profile-details.svg" />
 
 <br/>
 
 <img alt="Repos per Language" src="./profile-summary-card-output/default/1-repos-per-language.svg" />
-<img alt="Stats" src="./profile-summary-card-output/default/3-stats.svg" />
+<img alt="Annual Stats" src="./profile-summary-card-output/default/3-stats.svg" />
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jingChen55&theme=tokyonight&hide_border=true&background=00000000" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=jingChen55&theme=default&hide_border=true&background=00000000" />
-  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=jingChen55&theme=tokyonight&hide_border=true&background=00000000" />
-</picture>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jingChen55&theme=tokyo-night&hide_border=true&area=true&bg_color=00000000" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jingChen55&theme=github-compact&hide_border=true&area=true&bg_color=00000000" />
-  <img alt="Contribution Activity Graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jingChen55&theme=tokyo-night&hide_border=true&area=true&bg_color=00000000" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jingChen55&theme=tokyonight&hide_border=true&background=00000000&v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=jingChen55&theme=default&hide_border=true&background=00000000&v=2" />
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=jingChen55&theme=tokyonight&hide_border=true&background=00000000&v=2" />
 </picture>
 
 </div>
