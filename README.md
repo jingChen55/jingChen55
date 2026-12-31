@@ -54,14 +54,6 @@ Building multi-agent orchestration, cross-platform control planes, and practical
 <img alt="Repos per Language" src="./profile-summary-card-output/default/1-repos-per-language.svg" />
 <img alt="Annual Stats" src="./profile-summary-card-output/default/3-stats.svg" />
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jingChen55&theme=tokyonight&hide_border=true&background=00000000&v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=jingChen55&theme=default&hide_border=true&background=00000000&v=2" />
-  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=jingChen55&theme=tokyonight&hide_border=true&background=00000000&v=2" />
-</picture>
-
 </div>
 
 ---
