@@ -19,14 +19,27 @@ Building multi-agent orchestration, cross-platform control planes, and practical
 
 ---
 
-### ✨ Featured Projects
+### 📦 Recent Releases
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**baton**](https://github.com/jingChen55/baton) | Private, zero-relay multi-agent (Codex, Claude Code, custom CLI) remote control plane for macOS and Android | `TypeScript` |
-| [**grok-bot**](https://github.com/jingChen55/grok-bot) | Android App (Kotlin Compose) + PC Agent Gateway with Web Console & Background Service Installer | `Kotlin` `Compose` |
-| [**agent-worktree-observer**](https://github.com/jingChen55/agent-worktree-observer) | Read-only Git worktree, commit DAG & live multi-agent trace MiniApp plugin for MiniMax Code | `HTML` `JS` |
-| [**group-intelligence-site**](https://github.com/jingChen55/group-intelligence-site) | Official showcase site for the Group Intelligence platform | `GitHub Pages` |
+<!-- recent_releases starts -->
+_Syncing recent releases..._
+<!-- recent_releases ends -->
+
+---
+
+### ✨ Recent Projects
+
+<!-- recent_projects starts -->
+_Syncing recent projects..._
+<!-- recent_projects ends -->
+
+---
+
+### 📝 Recent Notes
+
+<!-- recent_notes starts -->
+_Syncing recent notes..._
+<!-- recent_notes ends -->
 
 ---
 
