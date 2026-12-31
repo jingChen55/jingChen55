@@ -47,17 +47,12 @@ Building multi-agent orchestration, cross-platform control planes, and practical
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jingChen55&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=00000000" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=jingChen55&show_icons=true&count_private=true&theme=default&hide_border=true&bg_color=00000000" />
-  <img alt="Jing Chen's GitHub Stats" height="170" src="https://github-readme-stats.vercel.app/api?username=jingChen55&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=00000000" />
-</picture>
-&nbsp;
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jingChen55&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=00000000" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jingChen55&layout=compact&langs_count=8&theme=default&hide_border=true&bg_color=00000000" />
-  <img alt="Top Languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jingChen55&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=00000000" />
-</picture>
+<img alt="Profile Details" src="./profile-summary-card-output/default/0-profile-details.svg" />
+
+<br/>
+
+<img alt="Repos per Language" src="./profile-summary-card-output/default/1-repos-per-language.svg" />
+<img alt="Stats" src="./profile-summary-card-output/default/3-stats.svg" />
 
 <br/>
 
